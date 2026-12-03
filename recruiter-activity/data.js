@@ -13,11 +13,13 @@ window.RAW=[
 ["Derek Smith","Fox Chapel",6,0,6,4,5,1,3,9,2,"8:12","10:56",[0,4,15,6,0,0,0,0,0,0],[0,4,6,1,0,0,0,0,0,0],7,0,0],
 ["Jacob Zaffuto","Fox Chapel",5,4,1,3,2,2,0,2,0,"8:18","11:27",[0,8,2,5,2,0,0,0,0,0],[0,0,0,2,0,0,0,0,0,0],1,2,0],
 ["Brittany Lear","Delmont",0,0,1,0,0,0,8,23,11,"9:51","11:39",[0,0,2,5,2,0,0,0,0,0],[6,2,21,2,3,0,0,0,0,0],1,0,0],
-["Greg Madler","Delmont",0,0,0,0,0,0,0,656,66,"","",[0,0,0,0,0,0,0,0,0,0],[16,65,36,59,546,0,0,0,0,0],0,0,0],
 ["Robert Petrisko","COEM: Inhouse",0,0,0,0,0,0,0,24,4,"","",[0,0,0,0,0,0,0,0,0,0],[23,4,0,1,0,0,0,0,0,0],0,0,0],
+["Greg Madler","Delmont",0,0,0,0,0,0,0,656,66,"","",[0,0,0,0,0,0,0,0,0,0],[16,65,36,59,546,0,0,0,0,0],0,0,0],
 ];
 window.STARTS=[
 ["Delmont","Biscotti Brothers Bakery","Donna Nagg",2,"12/07"],
+["Delmont","Biscotti Brothers Bakery","Stephen Nelson",1,"12/07"],
+["Delmont","Crisp Control Inc","Donna Nagg",1,"12/07"],
 ["Delmont","Technimark, Inc","Kaytee Jack",1,"12/07"],
 ["Fox Chapel","Service Master of Pittsburgh","Brittany Lear",1,"12/07"],
 ];
