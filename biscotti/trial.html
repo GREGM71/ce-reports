@@ -397,6 +397,40 @@ footer .fbrand .celogo{width:40px;height:40px}
 .final .sblogo{height:19px;margin-top:8px;opacity:.9}
 .lead a,.note a{color:inherit}
 
+
+/* SKU section: the one objection, answered */
+#skus .skugrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:900px){#skus .skugrid{grid-template-columns:1fr}}
+#skus .vid{border-radius:var(--r);overflow:hidden;border:2px solid var(--robot);background:#000;aspect-ratio:16/9}
+#skus .vid iframe{width:100%;height:100%;border:0;display:block}
+#skus .vidcap{margin-top:10px;font-size:14.5px;color:#C4D6E8}
+#skus .vidcap a{color:var(--gold);font-weight:600}
+#skus .big{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#skus .bn{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:16px}
+#skus .bn .v{font:800 clamp(30px,3.6vw,42px)/1 var(--f-display);color:var(--robot)}
+#skus .bn .k{font:700 17px var(--f-display);letter-spacing:.06em;text-transform:uppercase;color:#fff;margin-top:6px}
+#skus .bn .s{font-size:14px;color:#C4D6E8;margin-top:4px;line-height:1.35}
+#skus h3.sub{font-size:28px;color:#fff;margin:40px 0 16px}
+#skus .sflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:k}
+@media (max-width:900px){#skus .sflow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){#skus .sflow{grid-template-columns:1fr}}
+#skus .sflow > div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:18px;counter-increment:k}
+#skus .sflow > div::before{content:counter(k);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--robot);color:#022;font:800 19px var(--f-display);margin-bottom:10px}
+#skus .sflow h4{font:700 21px/1.1 var(--f-display);color:#fff;margin:0 0 6px}
+#skus .sflow p{color:#C4D6E8;font-size:15px;margin:0}
+#skus .sflow q{display:inline-block;margin-top:6px;font:600 14px var(--f-body);color:var(--gold);quotes:"\201C" "\201D"}
+#skus .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){#skus .feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){#skus .feat{grid-template-columns:1fr}}
+#skus .feat > div{border-left:3px solid var(--robot);padding:4px 0 4px 14px}
+#skus .feat h4{font:700 20px/1.1 var(--f-display);color:#fff;margin:0 0 4px}
+#skus .feat p{color:#C4D6E8;font-size:15px;margin:0}
+#skus .feat .tag{display:inline-block;font:700 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;background:var(--robot);color:#022;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+#skus .prove{margin-top:36px;background:rgba(255,176,0,.10);border:1px solid rgba(255,194,51,.45);border-radius:var(--r);padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 28px}
+@media (max-width:760px){#skus .prove{grid-template-columns:1fr}}
+#skus .prove h3{grid-column:1/-1;font-size:26px;color:#fff;margin-bottom:6px}
+#skus .prove p{margin:0;color:#DCE8F4;font-size:15.5px}
+#skus .prove b{color:#fff}
 </style>
 </head>
 <body>
@@ -420,7 +454,7 @@ footer .fbrand .celogo{width:40px;height:40px}
         <h1 class="rise">One robot on your line for <em>60 days.</em> Free.</h1>
         <p class="lead rise d1">A six-axis, AI-enabled Standard Bots Core robot, the end-of-arm tooling built for your product, and the engineering to install it on your Greensburg line. We bring it, set it up, train your leads and run it with you for 60 days. <b style="color:#fff">You pay nothing during the trial.</b></p>
         <div class="counter rise d2"><div class="k">What we put on your floor</div><div class="v num">$<span>80,000</span></div><div class="s">A $40,000 Core robot plus up to $40,000 of tooling, fixtures, installation and programming. Your cost for 60 days: $0.</div></div>
-        <div class="cta-row rise d3"><a class="btn primary" href="#trial">How the trial works</a><a class="btn ghost" href="videos.html">Watch the robots work</a><a class="btn ghost" href="pricing.html">Pricing after the trial</a></div>
+        <div class="cta-row rise d3"><a class="btn primary" href="#skus">Every SKU you make</a><a class="btn ghost" href="#trial">How the trial works</a><a class="btn ghost" href="videos.html">Watch the robots work</a><a class="btn ghost" href="pricing.html">Pricing after the trial</a></div>
       </div>
       <div class="scene" aria-hidden="true">
   <svg id="scn" viewBox="0 0 600 380" role="presentation">
@@ -465,6 +499,51 @@ footer .fbrand .celogo{width:40px;height:40px}
   </div>
 </header>
 <main>
+  <section class="band dark" id="skus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Your question: how many SKUs can it handle?</div>
+        <h2>Every cookie you make. Teach it once, then pick it from a list.</h2>
+        <p class="lead">The robot doesn't need a fixture, a tray or a new program for each product. It finds cookies with a camera and AI. Each SKU is taught on the tablet in a few minutes and saved. Changing products means choosing that SKU from a list, and there's no set limit on how many you save.</p>
+      </div>
+      <div class="skugrid">
+        <div>
+          <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/tQa6yvAwLUI?rel=0" title="Reconfigure jobs in 30 seconds with Standard Bots ClickFind" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <p class="vidcap"><b style="color:#fff">Watch: a new job taught in 30 seconds (0:44).</b> The operator taps the part on screen and the robot picks it. Second demo: <a href="https://www.youtube.com/watch?v=qjtsW9Xhg7A" target="_blank" rel="noopener">Teach a robot to find parts with ClickFind (0:34)</a>.</p>
+        </div>
+        <div class="big">
+          <div class="bn"><div class="v">No limit</div><div class="k">SKUs saved</div><div class="s">Each SKU is its own saved skill. Use it on any line, any shift, as often as you need.</div></div>
+          <div class="bn"><div class="v">Minutes</div><div class="k">To add a SKU</div><div class="s">Tap the cookie on screen, or type its name. No vision experience needed.</div></div>
+          <div class="bn"><div class="v">1 tap</div><div class="k">Changeover</div><div class="s">Your lead picks the next SKU on the tablet. No re-programming.</div></div>
+          <div class="bn"><div class="v">$0</div><div class="k">New fixtures</div><div class="s">The camera finds each cookie wherever it lands on the belt.</div></div>
+        </div>
+      </div>
+
+      <h3 class="sub">How a new cookie goes in</h3>
+      <div class="sflow">
+        <div><h4>Put a few under the camera</h4><p>Lay out a handful of the new cookie the way it comes down your line.</p></div>
+        <div><h4>Show the robot</h4><p>Tap the cookies on the tablet (ClickFind), or just type what they are (TextFind).</p><q>chocolate chip cookie</q></div>
+        <div><h4>Save it as a SKU</h4><p>Name it for your product code. It's saved and ready for every routine that needs it.</p></div>
+        <div><h4>Switch any time</h4><p>At changeover, your lead picks the SKU from the list and presses Play.</p></div>
+      </div>
+
+      <h3 class="sub">New in Standard Bots' latest release (10.27)</h3>
+      <div class="feat">
+        <div><h4>Touching cookies, picked one by one</h4><p>Cookies that bump together on the belt are seen as separate pieces, not one blob.</p></div>
+        <div><h4>Knows which way it faces</h4><p>Reads printed or molded markings to tell the front of a product, so packs go in the right way up.</p></div>
+        <div><h4>Round, square or bar</h4><p>Handles symmetric shapes like rounds, squares and hex, so every shape you bake is covered.</p></div>
+        <div><h4>Size check on every pick</h4><p>Flags pieces that are too small or too large, so off-size cookies don't get packed.</p></div>
+        <div><h4>Spots broken cookies</h4><p>The Inspect skill can find defects or debris, and the robot sets those pieces aside.</p></div>
+        <div><h4>Describe the job, it builds it <span class="tag">AI Agent</span></h4><p>Tell the robot's AI Agent what a new product needs and it drafts the routine. Your lead reviews it and presses Play.</p></div>
+      </div>
+
+      <div class="prove">
+        <h3>We prove it on your SKUs during the 60 days.</h3>
+        <p><b>Every SKU that runs on the trial station gets taught</b> in the first weeks, by us, with your leads watching. The weekly report shows picks per hour for each one.</p>
+        <p><b>If a product needs a different gripper</b>, like a loose cookie compared with a packed tray, we build it into the trial tooling at our cost. Changeover is a quick tool swap your lead can do.</p>
+      </div>
+    </div>
+  </section>
   <section class="band alt" id="savings">
     <div class="wrap">
       <div class="sec-head">
