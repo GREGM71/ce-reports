@@ -548,7 +548,7 @@ footer .fbrand .celogo{width:40px;height:40px}
     <div class="wrap">
       <div class="sec-head">
         <div class="kicker">What Biscotti saves</div>
-        <h2>Start with four robots. Grow to every temp position.</h2>
+        <h2>10 robots take over 30 of your 65 temp positions.</h2>
         <p class="lead" id="sv-lead">All three shifts, lease to own, compared with what those positions cost you today in bill rate, overtime and turnover.</p>
       </div>
       <div class="svgrid" id="svCards"></div>
@@ -696,8 +696,8 @@ footer .fbrand .celogo{width:40px;height:40px}
     setup: { simple: { label: "Simple", allow: 10000, add: 0 }, standard: { label: "Standard", allow: 20000, add: 1.75 }, complex: { label: "Complex", allow: 40000, add: 5.50 } },
     rtDisc: [[10, 1.50], [5, 0.75], [1, 0]],
     jobs: [
-      { id: "pick", name: "Picking cookies off the conveyor", robot: "Spark", list: 29500, install: 8000, start: 3, plant: 8 },
-      { id: "pack", name: "Packing cookies into trays and cartons", robot: "Core", list: 39500, install: 15000, start: 1, plant: 8 }
+      { id: "pick", name: "Picking cookies off the conveyor", robot: "Spark", list: 29500, install: 8000, start: 3, plant: 5 },
+      { id: "pack", name: "Packing cookies into trays and cartons", robot: "Core", list: 39500, install: 15000, start: 1, plant: 5 }
     ]
   };
   const NOOP = new Proxy(function () {}, { get: (t, k) => k === "style" ? {} : k === "classList" ? { toggle() {}, add() {} } : NOOP, set: () => true, apply: () => NOOP });
@@ -791,10 +791,10 @@ footer .fbrand .celogo{width:40px;height:40px}
     const svCard = (m, big, title) => `<div class="card svcard${big ? " all" : ""}"><div class="kicker">${title}</div><div class="sub">${m.n} robots replace ${m.n * 3} temp positions across three shifts</div>
       <div class="spend"><div><div class="k">Annual spend today</div><div class="v t num">${usd(m.now)}</div><small>${usd(m.nowBill)} bill rate and overtime<br>${usd(m.nowHid)} turnover and retraining</small></div><div class="arrow" aria-hidden="true">→</div><div><div class="k">With robots, yrs 1–3</div><div class="v r num">${usd(m.lease.yr)}</div><small>${usd(m.lease.after)} a year from year 4,<br>once you own them</small></div></div>
       <div class="hl"><span class="tv num">${usd(m.lease.save)}</span><span class="pct num">${Math.round(m.lease.save / m.now * 100)}% less</span></div><div class="sub" style="margin-top:-4px">saved every year of the lease</div>
-      <div class="rows">${[["Saved over the 36-month lease", usd(m.lease.save3)], ["Saved each year once you own them (" + Math.round(m.lease.saveAfter / m.now * 100) + "% less)", usd(m.lease.saveAfter)], ["Saved over 6 years", usd(m.lease.save6)], ["Capital from Biscotti", "None"]].map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("")}</div></div>`;
-    $("svCards").innerHTML = svCard(SA, false, "Phase 1 · 4 robots") + svCard(SB, true, "Every temp position we fill · 16 robots");
+      <div class="rows">${[["Saved over the 36-month lease", usd(m.lease.save3)], ["Saved each year once you own them (" + Math.round(m.lease.saveAfter / m.now * 100) + "% less)", usd(m.lease.saveAfter)], ["Saved over 6 years", usd(m.lease.save6)], ["Capital from Biscotti", "None"]].concat(big ? [["Share of your 65 temp positions covered", Math.round(m.n * 3 / 65 * 100) + "%"], ["Cut to your total temp spend (all 65), yrs 1–3", Math.round(m.lease.save / (m.now / (m.n * 3) * 65) * 100) + "%"], ["Cut to your total temp spend once you own them", Math.round(m.lease.saveAfter / (m.now / (m.n * 3) * 65) * 100) + "%"]] : []).map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("")}</div></div>`;
+    $("svCards").innerHTML = svCard(SA, false, "Phase 1 · 4 robots") + svCard(SB, true, "10 robots · 30 of your 65 temp positions");
     $("sv-lead").textContent = `All three shifts, lease to own with a ${SA.S.label.toLowerCase()} tooling allowance (${kM(SA.S.allow)} a station) built into the rate, compared with what those positions cost you today in bill rate, overtime and turnover.`;
-    drawSv([["Phase 1 · 4 robots", SA], ["Every temp position · 16 robots", SB]]);
+    drawSv([["Phase 1 · 4 robots", SA], ["10 robots · 30 positions", SB]]);
 
     // Rate card
     $("rcBody").replaceChildren(...["Spark", "Core", "Thor"].map(rb => { const tr = document.createElement("tr"); const a = document.createElement("td"); a.textContent = rb; a.style.font = "600 15.5px var(--f-body)"; tr.appendChild(a);
