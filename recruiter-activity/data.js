@@ -1,21 +1,22 @@
 // Recruiter Activity Board data. Replaced each weekday by the automatic refresh.
-window.META={day:"Fri Dec 25",date:"Dec 25 2026",asof:"3:02 PM",sysSent:20,sysReplies:4,startingToday:0};
+window.META={day:"Fri Dec 25",date:"Dec 25 2026",asof:"3:51 PM",sysSent:20,sysReplies:4,startingToday:0};
 window.RAW=[
-["Brooke Woody","Charleston",0,0,7,11,0,0,7,0,0,"8:32","3:01",[0,1,0,0,4,4,3,10,3,0],[0,0,0,0,0,0,0,0,0,0],7,0,0],
+["Brooke Woody","Charleston",0,0,8,12,0,0,8,0,0,"8:32","3:51",[0,1,0,0,4,4,3,10,6,0],[0,0,0,0,0,0,0,0,0,0],8,0,0],
+["Stephen Nelson","Delmont",0,0,1,5,0,0,1,0,0,"8:31","3:14",[0,1,1,0,0,3,0,0,2,0],[0,0,0,0,0,0,0,0,0,0],1,0,0],
 ["Andy Draskovic","New Kensington",0,0,2,2,0,0,2,70,1,"8:31","11:19",[0,3,0,0,3,0,0,0,0,0],[12,16,0,0,0,0,0,43,0,0],2,0,0],
-["Greg Madler","Delmont",0,0,0,0,0,0,0,72,26,"","",[0,0,0,0,0,0,0,0,0,0],[8,5,0,0,23,17,18,25,2,0],0,0,0],
+["Greg Madler","Delmont",0,0,0,0,0,0,0,79,28,"","",[0,0,0,0,0,0,0,0,0,0],[8,5,0,0,23,17,18,25,11,0],0,0,0],
 ];
 window.STARTS=[
 ];
 window.SHOW=[
-["Brooke Woody","Charleston",0,131,15],
+["Brooke Woody","Charleston",0,132,15],
 ["Sam Skeba","New Kensington",0,61,10],
 ["Kaytee Jack","Delmont",0,50,10],
 ["Donna Hecht","Delmont",0,46,7],
 ["Ross Madler","Charleston",0,42,8],
 ["Charise Adams","Charlotte NC ",0,42,1],
 ["Derek Smith","Fox Chapel",0,40,5],
-["Stephen Nelson","Delmont",0,39,3],
+["Stephen Nelson","Delmont",0,40,3],
 ["Andy Draskovic","New Kensington",0,34,4],
 ["Donna Nagg","Delmont",0,31,3],
 ["Hannah Oteri","Charleston",0,14,1],
